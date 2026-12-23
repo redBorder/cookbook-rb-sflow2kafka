@@ -1,5 +1,4 @@
 # Flags
-default['redborder-sflow2kafka']['registered'] = false
 
 # x2kafka sflow listener
 default['redborder-sflow2kafka']['port'] = 6343
