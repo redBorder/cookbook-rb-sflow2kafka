@@ -1,6 +1,13 @@
 cookbook-rb-sflow2kafka CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [a7b92c2] Merge pull request #7 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [256d392] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
